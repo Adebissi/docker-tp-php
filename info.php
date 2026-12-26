@@ -31,6 +31,11 @@ $infos = [
       <tr><td><?= htmlspecialchars($cle) ?></td><td><?= htmlspecialchars($valeur) ?></td></tr>
     <?php endforeach; ?>
   </table>
+  <h2>Journal des versions</h2>
+  <ul>
+    <li><strong>1.1.0</strong> – bandeau « Nouveautés » sur l'accueil, journal des versions.</li>
+    <li><strong>1.0.0</strong> – accueil, page d'informations, endpoint de santé, healthcheck Docker.</li>
+  </ul>
   <p><a href="index.php">Retour à l'accueil</a></p>
 </body>
 </html>

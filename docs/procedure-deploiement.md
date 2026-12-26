@@ -7,10 +7,13 @@ Prérequis : Docker Desktop démarré (moteur Linux, backend WSL 2).
 
 ## 1. Lancement
 
+Le tag Git détermine le code construit : `v1.0.0` (APP_VERSION=1.0.0 dans `.env.example`)
+ou `v1.1.0` / `main` (APP_VERSION=1.1.0).
+
 ```powershell
 Copy-Item .env.example .env          # une seule fois
 docker compose config                # vérifier la configuration résolue
-docker compose up -d --build         # construit mon-app-php:1.0.0 et démarre le service
+docker compose up -d --build         # construit mon-app-php:<APP_VERSION> et démarre le service
 docker compose ps                    # le service web doit être "running (healthy)"
 Invoke-RestMethod http://localhost:8080/health.php   # status = ok
 ```
