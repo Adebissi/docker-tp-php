@@ -38,7 +38,7 @@ Puis ouvrir http://localhost:8080, http://localhost:8080/info.php et http://loca
 | `v1.0.0` | `mon-app-php:1.0.0` | Accueil, `info.php`, `health.php`, healthcheck |
 | `v1.1.0` | `mon-app-php:1.1.0` | Nouveau bandeau « Nouveautés » sur l'accueil, journal des versions dans `info.php` |
 
-Images publiées : `<utilisateur>/mon-app-php:1.0.0` et `<utilisateur>/mon-app-php:1.1.0` sur Docker Hub.
+Images publiées : `adebissi/mon-app-php:1.0.0` et `adebissi/mon-app-php:1.1.0` sur Docker Hub.
 
 La version est **inscrite dans l'image** au build (`--build-arg APP_VERSION=…`) : la version affichée
 correspond toujours à l'image réellement exécutée, ce qui rend le rollback vérifiable.

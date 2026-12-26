@@ -76,14 +76,14 @@ docker inspect tp-php-web-1 --format "{{.Config.Image}}"   # -> mon-app-php:1.0.
 Invoke-WebRequest http://localhost:8080 -UseBasicParsing   # la page affiche 1.0.0
 ```
 
-Depuis le registre (autre machine) : `docker pull <utilisateur>/mon-app-php:1.0.0`.
+Depuis le registre (autre machine) : `docker pull adebissi/mon-app-php:1.0.0`.
 
 > Ne jamais faire `docker compose up --build` pendant un rollback : cela reconstruirait le tag 1.0.0 avec le code courant.
 
 ## 5. Publication dans le registre (Docker Hub)
 
 ```powershell
-$DockerUser = "<utilisateur>"
+$DockerUser = "adebissi"
 docker tag mon-app-php:1.0.0 "$DockerUser/mon-app-php:1.0.0"
 docker tag mon-app-php:1.1.0 "$DockerUser/mon-app-php:1.1.0"
 docker login --username $DockerUser      # saisie interactive, jamais de mot de passe dans un fichier
